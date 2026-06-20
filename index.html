@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Barbearia Estilo Livre: cortes, barba e cuidados masculinos com personalidade.">
+    <title>Estilo Livre | Barbearia</title>
+
+    <!-- Bootstrap 5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2" aria-label="Navegacao principal">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+                    <img class="brand-logo" src="img/logo.svg" alt="Logotipo da Barbearia Estilo Livre" width="46" height="46">
+                    <span>Estilo Livre</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegacao">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-3 mb-lg-0 align-items-lg-center gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre nos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Servicos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                    <a class="btn btn-primary ms-lg-3" href="#contato">Agendar horario</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section class="hero d-flex align-items-center" id="home">
+            <div class="hero__overlay"></div>
+            <div class="container position-relative py-5">
+                <div class="row">
+                    <div class="col-12 col-lg-8 col-xl-7 text-white">
+                        <span class="badge text-bg-primary mb-3 px-3 py-2">Barbearia e estilo masculino</span>
+                        <h1 class="hero__title display-1 fw-bold mb-3">Estilo Livre</h1>
+                        <p class="hero__text lead mb-4">Seu visual, suas regras. Corte, barba e cuidado em um ambiente feito para quem valoriza autenticidade.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+                            <a class="btn btn-primary btn-lg px-4" href="#contato">Agende seu horario</a>
+                            <a class="btn btn-outline-light btn-lg px-4" href="#servicos">Conheca os servicos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre nos -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-12 col-lg-6">
+                        <img class="about-image img-fluid" src="img/barbearia.jpg" alt="Tesouras profissionais utilizadas pela barbearia" loading="lazy">
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <p class="section-label mb-2">Sobre nos</p>
+                        <h2 class="display-5 fw-bold mb-4">Tradicao no cuidado. Liberdade no estilo.</h2>
+                        <p class="text-secondary">A Estilo Livre nasceu para transformar a ida a barbearia em uma experiencia completa. Aqui, cada atendimento comeca com uma boa conversa e termina com um visual que combina com voce.</p>
+                        <p class="text-secondary mb-4">Nossa equipe une tecnicas classicas, tendencias atuais e produtos selecionados em um espaco descontraido e acolhedor.</p>
+
+                        <div class="row g-3" aria-label="Diferenciais da barbearia">
+                            <div class="col-6">
+                                <div class="stat border-start border-primary border-4 ps-3">
+                                    <strong class="d-block fs-3 text-dark">8 anos</strong>
+                                    <span class="text-secondary">de experiencia</span>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat border-start border-primary border-4 ps-3">
+                                    <strong class="d-block fs-3 text-dark">4,9</strong>
+                                    <span class="text-secondary">avaliacao dos clientes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicos -->
+        <section class="section bg-body-tertiary" id="servicos">
+            <div class="container">
+                <div class="row align-items-end mb-5 g-3">
+                    <div class="col-12 col-lg-8">
+                        <p class="section-label mb-2">Nossos servicos</p>
+                        <h2 class="display-5 fw-bold mb-0">Cuidado completo, do seu jeito.</h2>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <p class="text-secondary mb-0">Escolha o servico ideal ou monte uma experiencia completa para renovar o visual.</p>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+                    <div class="col">
+                        <article class="card service-card h-100 border-0 shadow-sm">
+                            <img src="img/corte.jpg" class="card-img-top service-card__image" alt="Barbeiro realizando corte de cabelo" loading="lazy">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                                    <h3 class="card-title h5 fw-bold mb-0">Corte masculino</h3>
+                                    <span class="badge text-bg-dark">R$ 45</span>
+                                </div>
+                                <p class="card-text text-secondary">Corte personalizado com acabamento e finalizacao profissional.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card service-card h-100 border-0 shadow-sm">
+                            <img src="img/barba.jpg" class="card-img-top service-card__image" alt="Barbeiro fazendo o acabamento de uma barba" loading="lazy">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                                    <h3 class="card-title h5 fw-bold mb-0">Barba completa</h3>
+                                    <span class="badge text-bg-dark">R$ 35</span>
+                                </div>
+                                <p class="card-text text-secondary">Desenho, toalha quente, hidratacao e acabamento com navalha.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card service-card h-100 border-0 shadow-sm">
+                            <img src="img/hidratacao.jpg" class="card-img-top service-card__image" alt="Ambiente preparado para cuidados e hidratacao" loading="lazy">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                                    <h3 class="card-title h5 fw-bold mb-0">Hidratacao</h3>
+                                    <span class="badge text-bg-dark">R$ 30</span>
+                                </div>
+                                <p class="card-text text-secondary">Tratamento para recuperar maciez, brilho e saude dos fios.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card service-card h-100 border-0 shadow-sm">
+                            <img src="img/acabamento.jpg" class="card-img-top service-card__image" alt="Cliente exibindo o resultado do novo visual" loading="lazy">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                                    <h3 class="card-title h5 fw-bold mb-0">Combo completo</h3>
+                                    <span class="badge text-bg-primary">R$ 70</span>
+                                </div>
+                                <p class="card-text text-secondary">Corte, barba e finalizacao em uma experiencia completa.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="section testimonials text-white" id="depoimentos">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <p class="section-label mb-2">Quem conhece, recomenda</p>
+                    <h2 class="display-5 fw-bold">O que nossos clientes dizem.</h2>
+                </div>
+
+                <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Depoimento 1"></button>
+                        <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="1" aria-label="Depoimento 2"></button>
+                        <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="2" aria-label="Depoimento 3"></button>
+                    </div>
+
+                    <div class="carousel-inner text-center pb-5">
+                        <div class="carousel-item active">
+                            <figure class="testimonial mx-auto px-5">
+                                <blockquote class="blockquote fs-4 mb-4">&ldquo;Atendimento excelente e corte impecavel. Entenderam exatamente o estilo que eu queria.&rdquo;</blockquote>
+                                <figcaption class="blockquote-footer text-white-50 mb-0">Lucas Martins, cliente ha 3 anos</figcaption>
+                            </figure>
+                        </div>
+                        <div class="carousel-item">
+                            <figure class="testimonial mx-auto px-5">
+                                <blockquote class="blockquote fs-4 mb-4">&ldquo;O ambiente e muito bom e a equipe realmente domina o que faz. A barba ficou perfeita.&rdquo;</blockquote>
+                                <figcaption class="blockquote-footer text-white-50 mb-0">Rafael Souza, cliente mensal</figcaption>
+                            </figure>
+                        </div>
+                        <div class="carousel-item">
+                            <figure class="testimonial mx-auto px-5">
+                                <blockquote class="blockquote fs-4 mb-4">&ldquo;Virou minha barbearia de confianca. Pontualidade, cuidado e um resultado sempre consistente.&rdquo;</blockquote>
+                                <figcaption class="blockquote-footer text-white-50 mb-0">Daniel Oliveira, cliente ha 2 anos</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Proximo</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="section" id="contato">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-12 col-lg-5">
+                        <p class="section-label mb-2">Contato</p>
+                        <h2 class="display-5 fw-bold mb-4">Reserve seu proximo horario.</h2>
+                        <p class="text-secondary mb-4">Envie sua mensagem e nossa equipe entrara em contato para confirmar o melhor dia e horario.</p>
+
+                        <address class="contact-info mb-0">
+                            <p><strong class="d-block text-dark">Endereco</strong>Rua das Tesouras, 120 - Centro</p>
+                            <p><strong class="d-block text-dark">Telefone</strong>(31) 99999-2026</p>
+                            <p class="mb-0"><strong class="d-block text-dark">Funcionamento</strong>Terca a sabado, das 9h as 20h</p>
+                        </address>
+                    </div>
+
+                    <div class="col-12 col-lg-7">
+                        <form class="contact-form bg-body-tertiary p-4 p-md-5" action="#" method="post">
+                            <div class="row g-4">
+                                <div class="col-12 col-md-6">
+                                    <label for="nome" class="form-label fw-semibold">Nome</label>
+                                    <input type="text" class="form-control form-control-lg" id="nome" name="nome" placeholder="Seu nome" required>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="email" class="form-label fw-semibold">E-mail</label>
+                                    <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="voce@email.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensagem" class="form-label fw-semibold">Mensagem</label>
+                                    <textarea class="form-control" id="mensagem" name="mensagem" rows="5" placeholder="Qual servico voce deseja agendar?" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary btn-lg w-100" type="submit">Enviar mensagem</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+            <a class="d-flex align-items-center gap-2 text-white text-decoration-none fw-bold" href="#home">
+                <img src="img/logo.svg" alt="" width="38" height="38">
+                Estilo Livre
+            </a>
+            <p class="text-white-50 small mb-0">&copy; 2026 Estilo Livre. Projeto academico ficticio.</p>
+            <div class="d-flex gap-3">
+                <a class="footer-link" href="#">Instagram</a>
+                <a class="footer-link" href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+:root {
+    --barber-primary: #d62828;
+    --barber-primary-dark: #ad1f1f;
+    --barber-dark: #151515;
+    --barber-light: #f5f6f7;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+}
+
+body {
+    color: #252525;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn,
+.card,
+.form-control,
+.contact-form,
+.about-image {
+    border-radius: 6px;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--barber-primary);
+    --bs-btn-border-color: var(--barber-primary);
+    --bs-btn-hover-bg: var(--barber-primary-dark);
+    --bs-btn-hover-border-color: var(--barber-primary-dark);
+    --bs-btn-active-bg: var(--barber-primary-dark);
+    --bs-btn-active-border-color: var(--barber-primary-dark);
+}
+
+.text-bg-primary {
+    background-color: var(--barber-primary) !important;
+}
+
+.border-primary {
+    border-color: var(--barber-primary) !important;
+}
+
+.brand-logo {
+    border-radius: 4px;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.94rem;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ffffff;
+}
+
+.hero {
+    background-image: url("../img/hero.jpg");
+    background-position: center;
+    background-size: cover;
+    min-height: calc(100vh - 70px);
+    position: relative;
+}
+
+.hero__overlay {
+    background-color: rgba(0, 0, 0, 0.68);
+    inset: 0;
+    position: absolute;
+}
+
+.hero__title {
+    letter-spacing: 0;
+    line-height: 0.98;
+}
+
+.hero__text {
+    color: rgba(255, 255, 255, 0.82);
+    max-width: 650px;
+}
+
+.section {
+    padding-block: 96px;
+}
+
+.section-label {
+    color: var(--barber-primary);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.about-image {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.service-card {
+    overflow: hidden;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.service-card:hover {
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12) !important;
+    transform: translateY(-4px);
+}
+
+.service-card__image {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.testimonials {
+    background-color: var(--barber-dark);
+}
+
+.testimonial {
+    max-width: 850px;
+    min-height: 150px;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--barber-primary);
+}
+
+.contact-info {
+    color: #6c757d;
+    font-style: normal;
+}
+
+.contact-info p {
+    margin-bottom: 1.25rem;
+}
+
+.form-control:focus {
+    border-color: var(--barber-primary);
+    box-shadow: 0 0 0 0.25rem rgba(214, 40, 40, 0.18);
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+    color: #ffffff;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding-block: 1rem;
+    }
+
+    .hero {
+        min-height: 720px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .section {
+        padding-block: 64px;
+    }
+
+    .hero {
+        min-height: 640px;
+    }
+
+    .testimonial {
+        min-height: 230px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .service-card {
+        transition: none;
+    }
+}
